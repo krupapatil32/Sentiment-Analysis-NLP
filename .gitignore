@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Training checkpoints
+temp_output/
+
+# Large trained model weights
+trained_sentiment_model/model.safetensors
+
+# Environment files
+.env
+
+temp_output/
+trained_sentiment_model/model.safetensors
