@@ -7,3 +7,4 @@ matplotlib
 textblob
 scikit-learn
 transformers
+accelerate>=1.1.0
